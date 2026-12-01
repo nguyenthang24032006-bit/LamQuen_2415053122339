@@ -13,3 +13,6 @@ object QuyTacPhieu_2339{
         return "L${soThuTu}"
     }
 }
+data class PhienNhan(
+    var daNhan_2339: Int = 0
+)

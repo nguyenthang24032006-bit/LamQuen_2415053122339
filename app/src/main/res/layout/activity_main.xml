@@ -43,20 +43,37 @@
         android:layout_marginTop="12dp"
         android:orientation="horizontal">
 
+        <!-- Đổi Button cũ thành: -->
         <Button
-            android:id="@+id/btnKiemTra"
+            android:id="@+id/btnGhiNhan"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:layout_marginEnd="8dp"
-            android:text="Kiểm tra" />
-
+            android:text="Ghi nhận"
+            android:layout_marginEnd="8dp" />
         <Button
             android:id="@+id/btnXoa"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:text="Xóa" />
+
+        <!-- Thêm 2 TextView mới ở cuối LinearLayout: -->
+        <TextView
+            android:id="@+id/txtTong"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tổng: 0"
+            android:textSize="16sp"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:id="@+id/txtConLai"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Còn lại: 9"
+            android:textSize="16sp"
+            android:layout_marginTop="4dp" />
     </LinearLayout>
 
     <TextView
